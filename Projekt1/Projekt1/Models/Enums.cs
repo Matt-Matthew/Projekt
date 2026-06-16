@@ -1,6 +1,5 @@
 namespace Projekt1.Models;
 
-public class Enums
-{
-    
-}
+    public enum EmployeeRole {Standard, Admin}
+    public enum SoftwareCat {Finance,Education,Business,Other}
+    public enum TypeOfDiscount {Contract,Subscription}

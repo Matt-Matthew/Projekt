@@ -1,6 +1,10 @@
+using Projekt1.DTOs;
+
 namespace Projekt1.Services;
 
-public class IContractService
+public interface IContractService
 {
+    Task CreateContractAsync(CreateContractDto dto);
+    Task PayContractAsync(PayContractDto dto);
     
 }

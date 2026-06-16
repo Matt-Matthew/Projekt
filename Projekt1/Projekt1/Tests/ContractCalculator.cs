@@ -1,5 +1,5 @@
 namespace Projekt1.Tests;
-
+using System;
 public class ContractCalculator
 {
     public decimal CalculateFinalPrice(decimal basePrice, int suppYears, decimal promoDiscount, bool isRegularCustomer)
